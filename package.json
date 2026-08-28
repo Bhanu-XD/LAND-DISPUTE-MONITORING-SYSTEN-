@@ -1,0 +1,17 @@
+{
+  "name": "land-dispute-monitoring-system",
+  "version": "1.0.0",
+  "description": "Automated Land Dispute Monitoring System",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm start --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "npx concurrently \"npm run backend\" \"npm run frontend\"",
+    "test": "npm test --prefix backend"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
